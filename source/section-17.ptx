@@ -1,0 +1,738 @@
+<worksheet xml:id="ws-normal-dist">
+ <title>The Normal Distribution (3.3) </title>
+<page>
+    <p>
+      The famous <q>bell shaped curve</q> is a common distribution for many
+      variables. It is symmetric, with the mean = median = mode. It
+      approximately describes many variables such as heights and weights of
+      large populations, test scores, or IQs. 
+      </p>
+            <image xml:id="norm1" width="50%">
+       <latex-image>
+   \begin{tikzpicture}[scale=0.75]
+    \pgfmathdeclarefunction{gauss}{2}{%
+  \pgfmathparse{1/(#2*sqrt(2*pi))*exp(-((x-#1)^2)/(2*#2^2))}%
+  }
+\begin{axis}[
+  no markers, domain=-4:4, samples=100,
+  axis lines*=left, %xlabel=$x$, ylabel=$y$,
+  every axis y label/.style={at=(current axis.above origin),anchor=south},
+  every axis x label/.style={at=(current axis.right of origin),anchor=west},
+  height=5cm, width=12cm,
+  xtick=\empty, ytick=\empty,
+  enlargelimits=false, clip=false, axis on top,
+  grid = major
+  ]
+  \addplot [very thick,black!50!black] {gauss(0,1)};
+  \draw (axis cs: -3,-.01)--(axis cs:-3,.01);
+   \draw (axis cs: -2,-.01)--(axis cs:-2,.01);
+   \draw (axis cs: -1,-.01)--(axis cs:-1,.01);
+   \draw (axis cs: 0,-.01)--(axis cs:0,.01);
+   \draw (axis cs: 1,-.01)--(axis cs:1,.01);
+   \draw (axis cs: 2,-.01)--(axis cs:2,.01);
+   \draw (axis cs: 3,-.01)--(axis cs:3,.01);
+%   \addplot [fill=cyan!20, draw=none, domain=1.28:3] {gauss(0,1)} \closedcycle;
+%   \draw (axis cs: 1.28,-.05) node[below] {$z_{0.10}$};
+\end{axis}
+\end{tikzpicture}
+</latex-image>
+</image>
+      <exercise workspace=".75in">
+        <statement>
+          <p>
+            If a random variable <m>X</m> has a
+        <fillin characters="20"/> distribution, then its pdf is
+          </p>
+          <p>
+            <m>f(x)=</m>
+          </p>
+        </statement> 
+    </exercise>
+    <p>
+      where <m>exp[u]=e^{u}</m> and <m>\mu</m> and <m>\sigma</m> are parameters
+      such that <m>-\infty \lt \mu \lt \infty</m> and
+      <m>0 \lt \sigma \lt \infty</m>.
+    </p>
+
+    <p>
+      We write <m>X \sim</m><fillin characters="15"/>
+    </p>
+
+    <p>
+      After some work we could find (see book) <m>M(t)=</m>
+    </p>
+
+    <p>
+      Using the moment generating function technique we find
+      <md>
+        E[X]=M'(0)=\underline{\hspace{1in}}
+      </md>
+      <md>
+        Var(X)=M''(0)-\mu^{2} =\underline{\hspace{1in}}
+      </md>
+    </p>
+
+
+<exercise>
+  <statement>
+    <p>
+      If <m>X</m> has pdf
+            <md>
+              f(x)=\frac{1}{\sqrt{50\pi}}exp\left[-\frac{(x+6)^{2}}{50}\right], \,\, -\infty \lt x \lt \infty
+            </md>
+            then how is <m>X</m> distributed? What is the moment generating
+            function? Add the correct numbers to the tick marks on the graph below.
+    </p>
+          <image xml:id="norm2" width="50%">
+       <latex-image>
+   \begin{tikzpicture}[scale=0.75]
+    \pgfmathdeclarefunction{gauss}{2}{%
+  \pgfmathparse{1/(#2*sqrt(2*pi))*exp(-((x-#1)^2)/(2*#2^2))}%
+  }
+\begin{axis}[
+  no markers, domain=-4:4, samples=100,
+  axis lines*=left, %xlabel=$x$, ylabel=$y$,
+  every axis y label/.style={at=(current axis.above origin),anchor=south},
+  every axis x label/.style={at=(current axis.right of origin),anchor=west},
+  height=5cm, width=12cm,
+  xtick=\empty, ytick=\empty,
+  enlargelimits=false, clip=false, axis on top,
+  grid = major
+  ]
+  \addplot [very thick,black!50!black] {gauss(0,1)};
+  \draw (axis cs: -3,-.01)--(axis cs:-3,.01);
+   \draw (axis cs: -2,-.01)--(axis cs:-2,.01);
+   \draw (axis cs: -1,-.01)--(axis cs:-1,.01);
+   \draw (axis cs: 0,-.01)--(axis cs:0,.01);
+   \draw (axis cs: 1,-.01)--(axis cs:1,.01);
+   \draw (axis cs: 2,-.01)--(axis cs:2,.01);
+   \draw (axis cs: 3,-.01)--(axis cs:3,.01);
+%   \addplot [fill=cyan!20, draw=none, domain=1.28:3] {gauss(0,1)} \closedcycle;
+%   \draw (axis cs: 1.28,-.05) node[below] {$z_{0.10}$};
+\end{axis}
+\end{tikzpicture}
+</latex-image>
+</image>
+  </statement>
+</exercise>  
+</page>
+<page>
+<exercise workspace=".25in">
+  <statement>
+    <p>
+       If the moment generating function of <m>X</m> is
+            <md>
+              M(t)=exp(9t+24t^{2})
+            </md>
+            then how is <m>X</m> distributed? What is the pdf? Add the correct numbers to the tick marks on the graph below.
+    </p>
+    <image xml:id="norm3" width="50%">
+       <latex-image>
+   \begin{tikzpicture}[scale=0.75]
+    \pgfmathdeclarefunction{gauss}{2}{%
+  \pgfmathparse{1/(#2*sqrt(2*pi))*exp(-((x-#1)^2)/(2*#2^2))}%
+  }
+\begin{axis}[
+  no markers, domain=-4:4, samples=100,
+  axis lines*=left, %xlabel=$x$, ylabel=$y$,
+  every axis y label/.style={at=(current axis.above origin),anchor=south},
+  every axis x label/.style={at=(current axis.right of origin),anchor=west},
+  height=5cm, width=12cm,
+  xtick=\empty, ytick=\empty,
+  enlargelimits=false, clip=false, axis on top,
+  grid = major
+  ]
+  \addplot [very thick,black!50!black] {gauss(0,1)};
+  \draw (axis cs: -3,-.01)--(axis cs:-3,.01);
+   \draw (axis cs: -2,-.01)--(axis cs:-2,.01);
+   \draw (axis cs: -1,-.01)--(axis cs:-1,.01);
+   \draw (axis cs: 0,-.01)--(axis cs:0,.01);
+   \draw (axis cs: 1,-.01)--(axis cs:1,.01);
+   \draw (axis cs: 2,-.01)--(axis cs:2,.01);
+   \draw (axis cs: 3,-.01)--(axis cs:3,.01);
+%   \addplot [fill=cyan!20, draw=none, domain=1.28:3] {gauss(0,1)} \closedcycle;
+%   \draw (axis cs: 1.28,-.05) node[below] {$z_{0.10}$};
+\end{axis}
+\end{tikzpicture}
+</latex-image>
+</image>
+  </statement>
+</exercise> 
+
+<exercise workspace="1in">
+  <statement>
+    <p>
+       <alert>Definition</alert> If <m>Z \sim N(0,1)</m> we say that <m>Z</m> has
+      a <fillin characters="25"/> normal distribution. In that case the cdf of <m>Z</m> is 
+    </p>
+  </statement>
+</exercise>  
+ <p>
+    <ul>
+      <li>
+        <p>
+          This integral cannot be evaluated to a closed formula. We must use
+          numerical approximations. We can use our calculator or the tables
+          Va and Vb in the back of the
+          book.
+        </p>
+      </li>
+
+      <li>
+        <p>
+          If the book refers to a random variable as <m> Z</m> then
+          it usually means <m>Z\sim N(0,1)</m>
+          has the standard normal distribution (should be clear
+          by context).
+        </p>
+      </li>
+
+      <li>
+        <p>
+          If
+          <m> Z \sim N(0,1)</m>, then we have special notation for the cdf.
+        </p>
+      </li>
+    </ul>
+  </p>
+
+
+    <p>
+      Define <m>\Phi(z)=P(Z\leq z)</m> for <m>Z\sim N(0,1).</m>
+    </p>
+
+    <p>
+      Then <m>\Phi(-z)=</m>
+    </p>
+
+    <image xml:id="normal" width="60%">
+       <latex-image>
+   \begin{tikzpicture}[scale=0.75]
+    \pgfmathdeclarefunction{gauss}{2}{%
+  \pgfmathparse{1/(#2*sqrt(2*pi))*exp(-((x-#1)^2)/(2*#2^2))}%
+  }
+\begin{axis}[
+  no markers, domain=-4:4, samples=100,
+  axis lines*=left, %xlabel=$x$, ylabel=$y$,
+  every axis y label/.style={at=(current axis.above origin),anchor=south},
+  every axis x label/.style={at=(current axis.right of origin),anchor=west},
+  height=5cm, width=12cm,
+  xtick={-3,-2,-1,0,1,2,3}, ytick=\empty,
+  enlargelimits=false, clip=false, axis on top,
+  grid = major
+  ]
+  \addplot [very thick,black!50!black] {gauss(0,1)};
+%   \addplot [fill=cyan!20, draw=none, domain=1.28:3] {gauss(0,1)} \closedcycle;
+%   \draw (axis cs: 1.28,-.05) node[below] {$z_{0.10}$};
+\end{axis}
+\end{tikzpicture}
+</latex-image>
+</image>
+</page>
+<page>
+    <p>
+      To use your calculator (or TI-84 app): Suppose
+      <m>X\sim N(\mu,\sigma^{2})</m> then normalcdf has parameters
+      normalcdf(lower bound, upper bound, <m>\mu</m>, <m>\sigma</m>).
+      <alert>Note</alert>: we write <m>X\sim (\mu,\sigma^{2})</m> but we just
+      enter the standard deviation <m>\sigma</m> into the calculator app.
+    </p>
+
+    <p>
+      <ul>
+        <li>
+          <p>
+            <m>P(a\leq X \leq b)=</m>normalcdf<m>(a,b,\mu,\sigma)</m>
+          </p>
+        </li>
+
+        <li>
+          <p>
+            If <m>Z\sim N(0,1)</m> has the standard normal distribution you can
+            leave off <m>\mu=0</m> and <m>\sigma=1</m>. That is
+            normalcdf<m>(a,b)=</m>normalcdf<m>(a,b,0,1)</m>. I.e., the default
+            is the standard normal distribution.
+          </p>
+        </li>
+
+        <li>
+          <p>
+            If your upper bound is infinity or your lower bound is negative
+            infinity, just use 999 or -999, respectively in the calculator.
+            <ul>
+              <li>
+                <p>
+                  <m>F(x)=P(X\leq x)=</m>normalcdf<m>(-999,x,\mu,\sigma)</m>
+                </p>
+              </li>
+
+              <li>
+                <p>
+                  <m>P(X\geq x)=</m>normalcdf<m>(x,999,\mu,\sigma)</m>
+                </p>
+              </li>
+            </ul>
+          </p>
+        </li>
+      </ul>
+    </p>
+
+    <exercise>
+      <introduction>
+        <p> Find the following with your calculator:</p>
+      </introduction>
+    <task workspace="0.25in">
+      <statement>
+        <p>
+          <m>X\sim N(2,25)</m>. Find <m>P(-3\leq X \leq 7)=</m>
+        </p>
+      </statement>
+    </task>
+    <task workspace="0.25in">
+      <statement>
+        <p>
+            <m>\Phi(1.96)=</m>
+        </p>
+      </statement>
+    </task>
+      <task workspace=".25in">
+        <statement>
+          <p>
+            <m>X\sim N(-2, 36)</m>. Find <m>P(X \gt 10)=</m>
+          </p>
+        </statement>
+      </task>
+      <task workspace=".25in">
+        <statement>
+          <p>
+            <m>Z\sim N(0,1)</m>. Find <m>P(-1\leq Z \leq 1)=</m> 
+          </p>
+        </statement>
+      </task>
+      <task workspace=".25in">
+        <statement>
+          <p>
+            <m>X\sim N(-4,4)</m>. Find <m>P(-6 \leq X \leq -2)=</m>
+          </p>
+        </statement>
+      </task>
+    </exercise>
+  </page>
+<page>
+    <p>
+      How does the Standard Normal pdf graph compare to the graphs of the pdf of
+      <m>X\sim N(\mu,\sigma^{2})</m> for <m>(\mu,\sigma^{2})\neq(0,1)?</m>
+    </p>
+
+    <p>
+      <md>
+        f(z)=\frac{1}{\sqrt{2\pi}}e^{-z^2/2}\,\,\,\,\,\,\,\,\,\,f(x)=\frac{1}{\sigma\sqrt{2\pi}}e^{-\frac{(x-\mu)^{2}}{2\sigma^{2}}}
+      </md>
+    </p>
+
+    <p>
+      <url href="https://www.desmos.com/calculator/j90rltnc9a"/>
+    </p>
+ 
+<exercise workspace="3in">
+  <statement>
+    <p>
+       <alert>Theorem <m>3.3-1</m></alert> If <m>X</m> is
+      <m>N(\mu,\sigma^{2})</m> then <m>Z=(X-\mu)/\sigma</m> is <m>N(0,1)</m>.
+    </p>
+    <p>
+      <alert>Proof:</alert>
+    </p>
+  </statement>
+</exercise>
+    <p>
+     Comment: You showed in Section 2.3 HWK #4, that if
+      <m>X</m> is a random variable with mean <m>\mu</m> and variance
+      <m>\sigma^{2}</m> that <m>Z=\frac{X-\mu}{\sigma}</m> has mean <m>\mu=0</m>
+      and variance <m>\sigma^{2}=1</m>. This is true for any distribution.
+    </p>
+      </page>
+<page>
+<exercise>
+    <statement>
+      <p>
+        Let <m>X \sim N(3,4)</m>. Use the normal curve to find <m>P(X \leq 2)</m> and shade the
+            corresponding region on each graph.
+      </p>
+      <image width="60%" source="tonormal.png"/>
+    </statement>
+</exercise>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+          Let <m>X \sim N(3,4)</m>. Convert <m>P(1\leq X \leq 5)</m> to a probability problem using a
+            standard normal variable, <m>Z</m>, then solve.
+      </p>
+    </statement>
+</exercise>
+  
+  
+    <p>
+      Recall the definition of percentile:
+    </p>
+
+    <p>
+      The <m>100p^{th}</m> percentile (for <m>0\leq p\leq 1</m>) is a number
+      <m>\pi_{p}</m> such that the area under the curve of <m>f(x)</m> to the
+      left of <m>\pi_{p}</m> is equal to <m>p</m>. That is
+      <md>
+        p=\int_{-\infty}^{\pi_p}f(x)\, dx = F(\pi_{p})
+      </md>
+    </p>
+
+    <p>
+      Note if <m>F(\pi_{p})=p</m>, then <m>F^{-1}(p)=\pi_{p}</m>. For the normal
+      distribution you can use your calculator to find <m>\pi_{p}</m> using the
+      inverse normal function: invnorm<m>(p,\mu,\sigma)=\pi_{p}</m>.
+    </p>
+
+    <p>
+      We define the value <m>z_{\alpha}</m> to be the real number such that
+      <m>P(Z\geq z_{\alpha})=\alpha.</m> That is, the area to the RIGHT of
+      <m>z_{\alpha}</m> under the standard normal curve is <m>\alpha.</m>
+    </p>
+      <image xml:id="norm4" width="50%">
+       <latex-image>
+   \begin{tikzpicture}
+    \pgfmathdeclarefunction{gauss}{2}{%
+  \pgfmathparse{1/(#2*sqrt(2*pi))*exp(-((x-#1)^2)/(2*#2^2))}%
+  }
+\begin{axis}[
+  no markers, domain=-4:4, samples=100,
+  axis lines*=left, %xlabel=$x$, ylabel=$y$,
+  every axis y label/.style={at=(current axis.above origin),anchor=south},
+  every axis x label/.style={at=(current axis.right of origin),anchor=west},
+  height=5cm, width=12cm,
+  xtick=\empty, ytick=\empty,
+  enlargelimits=false, clip=false, axis on top,
+  grid = major
+  ]
+  \addplot [very thick,black!50!black] {gauss(0,1)};
+  \draw (axis cs: -3,-.01)--(axis cs:-3,.01);
+   \draw (axis cs: -2,-.01)--(axis cs:-2,.01);
+   \draw (axis cs: -1,-.01)--(axis cs:-1,.01);
+   \draw (axis cs: 0,-.01)--(axis cs:0,.01);
+   \draw (axis cs: 1,-.01)--(axis cs:1,.01);
+   \draw (axis cs: 2,-.01)--(axis cs:2,.01);
+   \draw (axis cs: 3,-.01)--(axis cs:3,.01);
+%   \addplot [fill=cyan!20, draw=none, domain=1.28:3] {gauss(0,1)} \closedcycle;
+%   \draw (axis cs: 1.28,-.05) node[below] {$z_{0.10}$};
+\end{axis}
+\end{tikzpicture}
+</latex-image>
+</image>
+    </page>
+  <page>
+<exercise>
+  <introduction>
+    <p>
+       Let <m>Z\sim N(0,1)</m>.
+    </p>
+  </introduction>
+  <task workspace=".1in">
+    <statement>
+      <p>
+         Find the <m>35^{th}</m> percentile.
+      </p>
+    </statement>
+  </task>
+  <task workspace=".1in">
+    <statement>
+      <p>
+          Find <m>z_{.05}=</m>
+      </p>
+    </statement>
+  </task>
+  <task workspace=".1in">
+    <statement>
+      <p>
+             Find <m>z_{.10}=</m>
+      </p>
+    </statement>
+  </task>
+  <task workspace=".25in">
+    <statement>
+      <p>
+        Find a value of <m>c</m> so that <m>P(|Z|\lt c)=0.95</m>
+      </p>
+    </statement>
+  </task>
+  <task workspace=".25in">
+    <statement>
+      <p>
+         Find a value of <m>c</m> so that <m>P(|Z|\gt c)=0.25</m>
+      </p>
+    </statement>
+  </task>
+</exercise>
+</page>
+<page>
+<exercise>
+  <introduction>
+    <p>
+      Let <m>X\sim N(12,100).</m>
+    </p>
+  </introduction>
+  <task workspace=".25in">
+    <statement>
+      <p>
+        Find the <m>60^{th}</m> percentile.
+      </p>
+    </statement>
+  </task>
+    <task workspace=".25in">
+    <statement>
+      <p>
+        Find the value of <m>c</m> so that <m>P(X\gt c)=0.05</m>
+      </p>
+    </statement>
+  </task>
+    <task workspace="1in">
+    <statement>
+      <p>
+         Find <m>P(|X|\lt 0.25)=</m>
+      </p>
+    </statement>
+  </task>
+    <task workspace="1.5in">
+    <statement>
+      <p>
+         Find value of <m>c</m> so that <m>P(|X-12|\lt c)=0.95</m>
+      </p>
+    </statement>
+  </task>
+</exercise> 
+ 
+    <p>
+      There is also a relationship between the normal distribution and the
+      <m>\chi^{2}(r)</m> distribution as stated in the next theorem. We note this
+      here and will use it more next term in MTH 366.
+    </p>
+<exercise workspace="1in">
+  <statement>
+    <p>
+      <alert>Theorem <m>3.3-2</m></alert> If the random variable <m>X</m> is
+      <m>N(\mu, \sigma^{2})</m>, with <m>\sigma^{2} \gt 0</m>, then the random
+      variable <m>V=(X-\mu)^{2}/\sigma^{2} = Z^{2}</m> is <m>\chi^{2}(1)</m>.
+    </p>
+    <p>
+      <alert>Proof: </alert>
+    </p>
+  </statement>
+</exercise>
+</page>
+<page>
+    <p>
+      <em>Example</em>
+    </p>
+
+    <p>
+      If <m>Z</m> is <m>N(0,1)</m> then
+    </p>
+
+    <p>
+      <md>
+        P(|Z|\lt 1.96 = \sqrt{3.841})=0.95
+      </md>
+      and so
+      <md>
+        P(Z^{2} \lt 3.841) = 0.95
+      </md>
+      from the chi-square table with <m>r=1</m>.
+    </p>
+<exercise>
+  <introduction>
+    <p>
+       Suppose <m>X \sim N(5,16)</m>.
+    </p>
+  </introduction>
+  <task>
+    <statement>
+               <p>
+                  Label the <m>X</m> axis on the graph below to match this pdf.
+                </p>
+
+                 <image xml:id="normal2" width="60%">
+       <latex-image>
+   \begin{tikzpicture}[scale=0.75]
+    \pgfmathdeclarefunction{gauss}{2}{%
+  \pgfmathparse{1/(#2*sqrt(2*pi))*exp(-((x-#1)^2)/(2*#2^2))}%
+  }
+\begin{axis}[
+  no markers, domain=-4:4, samples=100,
+  axis lines*=left, %xlabel=$x$, ylabel=$y$,
+  every axis y label/.style={at=(current axis.above origin),anchor=south},
+  every axis x label/.style={at=(current axis.right of origin),anchor=west},
+  height=5cm, width=12cm,
+  xtick=\empty, ytick=\empty,
+  enlargelimits=false, clip=false, axis on top,
+  grid = major
+  ]
+  \addplot [very thick,black!50!black] {gauss(0,1)};
+  \draw (axis cs: -3,-.01)--(axis cs:-3,.01);
+   \draw (axis cs: -2,-.01)--(axis cs:-2,.01);
+   \draw (axis cs: -1,-.01)--(axis cs:-1,.01);
+   \draw (axis cs: 0,-.01)--(axis cs:0,.01);
+   \draw (axis cs: 1,-.01)--(axis cs:1,.01);
+   \draw (axis cs: 2,-.01)--(axis cs:2,.01);
+   \draw (axis cs: 3,-.01)--(axis cs:3,.01);
+%   \addplot [fill=cyan!20, draw=none, domain=1.28:3] {gauss(0,1)} \closedcycle;
+%   \draw (axis cs: 1.28,-.05) node[below] {$z_{0.10}$};
+\end{axis}
+\end{tikzpicture}
+</latex-image>
+</image>
+   
+    </statement>
+  </task>
+  <task workspace=".25in">
+    <statement>
+      <p>
+         Find <m>P(X\gt 8)</m>
+      </p>
+    </statement>
+  </task>
+  <task workspace=".25in">
+    <statement>
+      <p>
+        Find <m>P(0\lt X\lt 10)</m>
+      </p>
+    </statement>
+  </task>
+  <task workspace=".25in">
+    <statement>
+      <p>
+          Find <m>P(|X|\lt 1)</m>
+      </p>
+    </statement>
+  </task>
+  <task workspace=".25in">
+    <statement>
+      <p>
+         Find the <m>45^{th}</m> percentile
+      </p>
+    </statement>
+  </task>
+  </exercise>
+  </page>
+  <page>
+    <exercise>
+  <introduction>
+    <p>
+       Suppose <m>X \sim N(5,16)</m>.
+    </p>
+  </introduction>
+  <task workspace=".25in">
+    <statement>
+      <p>
+        Find the value of <m>c</m> so that <m>P(X\gt c)=0.7</m>.
+      </p>
+    </statement>
+  </task>
+  <task workspace=".25in">
+    <statement>
+      <p>
+         Find <m>P(|X|\gt 6)=</m>
+      </p>
+    </statement>
+  </task>
+  <task workspace=".25in">
+    <statement>
+      <p>
+         Find <m>P(|X-5|\lt 5)</m>
+      </p>
+    </statement>
+  </task>
+  <task workspace=".25in">
+    <statement>
+      <p>
+        Find <m>P(16\lt (X-5)^{2}\lt 20)</m>. Hint: Use Theorem 3.3-2.
+      </p>
+    </statement>
+  </task>
+</exercise>
+  <exercise>
+    <statement>
+      <p>
+         Match the random variable to the graph.
+         </p>
+         <p>
+          <m>X\sim N(0,2.25)</m>
+           <m>Y\sim N(2,0.04)</m>
+             <m>Z\sim N(0,1) </m>
+            <m>W\sim N(-2,0.25)</m>
+      </p>
+       <image scale="0.75" source="normal.png"/>
+    </statement>
+  </exercise> 
+  </page>
+  <page>
+  <exercise>
+    <introduction>
+      <p>
+          The weight of small packages of M&amp;M's follows a normal
+            distribution with mean <m>\mu= 52</m>g and a standard deviation of
+            <m>\sigma=1.5</m>g.
+      </p>
+    </introduction>
+    <task workspace=".25in">
+      <statement>
+        <p>
+           What is the probability that a package will weigh less than
+                  <m>50</m> grams?
+        </p>
+      </statement>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+            A quality control inspector weighs a random selection of 100
+                  small packages of M&amp;M's. What is the probability that more
+                  than 5 packages will weigh less than <m>50</m> grams?
+        </p>
+      </statement>
+    </task>
+  </exercise>
+  <exercise workspace=".5in">
+    <statement>
+      <p>
+         The moment generating function of <m>X</m> is given by
+            <md>
+              M(t)=exp(100t+100t^{2}/2)
+            </md>
+            Find <m>P(X\lt 95).</m>
+      </p>
+    </statement>
+  </exercise>
+ <exercise>
+  <introduction>
+    <p>
+       Let <m>X\sim N(\mu,\sigma^{2})</m>.
+    </p>
+  </introduction>
+  <task workspace="1in">
+    <statement>
+      <p>
+          If <m>\mu=10</m>, find <m>\sigma</m> so that
+                  <m>P(X\lt 8)=0.2</m>
+      </p>
+    </statement>
+  </task>
+  <task workspace="1in">
+    <statement>
+      <p>
+         If <m>\sigma=9</m>, find <m>\mu</m> so that
+                  <m>P(X\gt 10)=.75</m>
+      </p>
+    </statement>
+  </task>
+ </exercise>
+</page>
+   
+</worksheet>
