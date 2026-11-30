@@ -2456,6 +2456,168 @@ var ptx_lunr_docs = [
   "number": "16.12",
   "title": "",
   "body": "  Let . Use the table to find the following.                   The 95th percentile.    "
+},
+{
+  "id": "ws-normal-dist",
+  "level": "1",
+  "url": "ws-normal-dist.html",
+  "type": "Worksheet",
+  "number": "17",
+  "title": "The Normal Distribution (3.3)",
+  "body": " The Normal Distribution (3.3)   The famous bell shaped curve is a common distribution for many variables. It is symmetric, with the mean = median = mode. It approximately describes many variables such as heights and weights of large populations, test scores, or IQs.       If a random variable has a distribution, then its pdf is       where and and are parameters such that and .  We write   After some work we could find (see book)   Using the moment generating function technique we find      If has pdf then how is distributed? What is the moment generating function? Add the correct numbers to the tick marks on the graph below.           If the moment generating function of is then how is distributed? What is the pdf? Add the correct numbers to the tick marks on the graph below.          Definition If we say that has a normal distribution. In that case the cdf of is       This integral cannot be evaluated to a closed formula. We must use numerical approximations. We can use our calculator or the tables Va and Vb in the back of the book.    If the book refers to a random variable as then it usually means has the standard normal distribution (should be clear by context).    If , then we have special notation for the cdf.     Define for   Then        To use your calculator (or TI-84 app): Suppose then normalcdf has parameters normalcdf(lower bound, upper bound, , ). Note : we write but we just enter the standard deviation into the calculator app.      normalcdf     If has the standard normal distribution you can leave off and . That is normalcdf normalcdf . I.e., the default is the standard normal distribution.    If your upper bound is infinity or your lower bound is negative infinity, just use 999 or -999, respectively in the calculator.    normalcdf      normalcdf           Find the following with your calculator:      . Find               . Find        . Find        . Find        How does the Standard Normal pdf graph compare to the graphs of the pdf of for            Theorem If is then is .   Proof:     Comment: You showed in Section 2.3 HWK #4, that if is a random variable with mean and variance that has mean and variance . This is true for any distribution.      Let . Use the normal curve to find and shade the corresponding region on each graph.       Let . Convert to a probability problem using a standard normal variable, , then solve.    Recall the definition of percentile:  The percentile (for ) is a number such that the area under the curve of to the left of is equal to . That is   Note if , then . For the normal distribution you can use your calculator to find using the inverse normal function: invnorm .  We define the value to be the real number such that That is, the area to the RIGHT of under the standard normal curve is          Let .     Find the percentile.      Find       Find       Find a value of so that       Find a value of so that          Let      Find the percentile.      Find the value of so that       Find       Find value of so that      There is also a relationship between the normal distribution and the distribution as stated in the next theorem. We note this here and will use it more next term in MTH 366.     Theorem If the random variable is , with , then the random variable is .   Proof:        Example   If is then   and so from the chi-square table with .    Suppose .     Label the axis on the graph below to match this pdf.         Find       Find       Find       Find the percentile         Suppose .     Find the value of so that .      Find       Find       Find . Hint: Use Theorem 3.3-2.       Match the random variable to the graph.               The weight of small packages of M&M's follows a normal distribution with mean g and a standard deviation of g.     What is the probability that a package will weigh less than grams?      A quality control inspector weighs a random selection of 100 small packages of M&M's. What is the probability that more than 5 packages will weigh less than grams?       The moment generating function of is given by Find       Let .     If , find so that       If , find so that       "
+},
+{
+  "id": "ws-normal-dist-2-3",
+  "level": "2",
+  "url": "ws-normal-dist.html#ws-normal-dist-2-3",
+  "type": "Worksheet Exercise",
+  "number": "17.1",
+  "title": "",
+  "body": "  If a random variable has a distribution, then its pdf is      "
+},
+{
+  "id": "ws-normal-dist-2-8",
+  "level": "2",
+  "url": "ws-normal-dist.html#ws-normal-dist-2-8",
+  "type": "Worksheet Exercise",
+  "number": "17.2",
+  "title": "",
+  "body": "  If has pdf then how is distributed? What is the moment generating function? Add the correct numbers to the tick marks on the graph below.      "
+},
+{
+  "id": "ws-normal-dist-3-1",
+  "level": "2",
+  "url": "ws-normal-dist.html#ws-normal-dist-3-1",
+  "type": "Worksheet Exercise",
+  "number": "17.3",
+  "title": "",
+  "body": "  If the moment generating function of is then how is distributed? What is the pdf? Add the correct numbers to the tick marks on the graph below.      "
+},
+{
+  "id": "ws-normal-dist-3-2",
+  "level": "2",
+  "url": "ws-normal-dist.html#ws-normal-dist-3-2",
+  "type": "Worksheet Exercise",
+  "number": "17.4",
+  "title": "",
+  "body": "   Definition If we say that has a normal distribution. In that case the cdf of is   "
+},
+{
+  "id": "ws-normal-dist-4-3",
+  "level": "2",
+  "url": "ws-normal-dist.html#ws-normal-dist-4-3",
+  "type": "Worksheet Exercise",
+  "number": "17.5",
+  "title": "",
+  "body": "  Find the following with your calculator:      . Find               . Find        . Find        . Find     "
+},
+{
+  "id": "ws-normal-dist-5-4",
+  "level": "2",
+  "url": "ws-normal-dist.html#ws-normal-dist-5-4",
+  "type": "Worksheet Exercise",
+  "number": "17.6",
+  "title": "",
+  "body": "   Theorem If is then is .   Proof:    "
+},
+{
+  "id": "ws-normal-dist-6-1",
+  "level": "2",
+  "url": "ws-normal-dist.html#ws-normal-dist-6-1",
+  "type": "Worksheet Exercise",
+  "number": "17.7",
+  "title": "",
+  "body": "  Let . Use the normal curve to find and shade the corresponding region on each graph.    "
+},
+{
+  "id": "ws-normal-dist-6-2",
+  "level": "2",
+  "url": "ws-normal-dist.html#ws-normal-dist-6-2",
+  "type": "Worksheet Exercise",
+  "number": "17.8",
+  "title": "",
+  "body": "  Let . Convert to a probability problem using a standard normal variable, , then solve.   "
+},
+{
+  "id": "ws-normal-dist-7-1",
+  "level": "2",
+  "url": "ws-normal-dist.html#ws-normal-dist-7-1",
+  "type": "Worksheet Exercise",
+  "number": "17.9",
+  "title": "",
+  "body": "  Let .     Find the percentile.      Find       Find       Find a value of so that       Find a value of so that     "
+},
+{
+  "id": "ws-normal-dist-8-1",
+  "level": "2",
+  "url": "ws-normal-dist.html#ws-normal-dist-8-1",
+  "type": "Worksheet Exercise",
+  "number": "17.10",
+  "title": "",
+  "body": "  Let      Find the percentile.      Find the value of so that       Find       Find value of so that     "
+},
+{
+  "id": "ws-normal-dist-8-3",
+  "level": "2",
+  "url": "ws-normal-dist.html#ws-normal-dist-8-3",
+  "type": "Worksheet Exercise",
+  "number": "17.11",
+  "title": "",
+  "body": "   Theorem If the random variable is , with , then the random variable is .   Proof:    "
+},
+{
+  "id": "ws-normal-dist-9-4",
+  "level": "2",
+  "url": "ws-normal-dist.html#ws-normal-dist-9-4",
+  "type": "Worksheet Exercise",
+  "number": "17.12",
+  "title": "",
+  "body": "  Suppose .     Label the axis on the graph below to match this pdf.         Find       Find       Find       Find the percentile    "
+},
+{
+  "id": "ws-normal-dist-10-1",
+  "level": "2",
+  "url": "ws-normal-dist.html#ws-normal-dist-10-1",
+  "type": "Worksheet Exercise",
+  "number": "17.13",
+  "title": "",
+  "body": "  Suppose .     Find the value of so that .      Find       Find       Find . Hint: Use Theorem 3.3-2.    "
+},
+{
+  "id": "ws-normal-dist-10-2",
+  "level": "2",
+  "url": "ws-normal-dist.html#ws-normal-dist-10-2",
+  "type": "Worksheet Exercise",
+  "number": "17.14",
+  "title": "",
+  "body": "  Match the random variable to the graph.          "
+},
+{
+  "id": "ws-normal-dist-11-1",
+  "level": "2",
+  "url": "ws-normal-dist.html#ws-normal-dist-11-1",
+  "type": "Worksheet Exercise",
+  "number": "17.15",
+  "title": "",
+  "body": "  The weight of small packages of M&M's follows a normal distribution with mean g and a standard deviation of g.     What is the probability that a package will weigh less than grams?      A quality control inspector weighs a random selection of 100 small packages of M&M's. What is the probability that more than 5 packages will weigh less than grams?    "
+},
+{
+  "id": "ws-normal-dist-11-2",
+  "level": "2",
+  "url": "ws-normal-dist.html#ws-normal-dist-11-2",
+  "type": "Worksheet Exercise",
+  "number": "17.16",
+  "title": "",
+  "body": "  The moment generating function of is given by Find    "
+},
+{
+  "id": "ws-normal-dist-11-3",
+  "level": "2",
+  "url": "ws-normal-dist.html#ws-normal-dist-11-3",
+  "type": "Worksheet Exercise",
+  "number": "17.17",
+  "title": "",
+  "body": "  Let .     If , find so that       If , find so that     "
 }
 ]
 
