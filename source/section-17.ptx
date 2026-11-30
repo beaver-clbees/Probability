@@ -122,7 +122,7 @@
     <p>
        If the moment generating function of <m>X</m> is
             <md>
-              M(t)=exp(9t+24t^{2})
+              M(t)=exp(9t+8t^{2})
             </md>
             then how is <m>X</m> distributed? What is the pdf? Add the correct numbers to the tick marks on the graph below.
     </p>
@@ -234,7 +234,7 @@
       To use your calculator (or TI-84 app): Suppose
       <m>X\sim N(\mu,\sigma^{2})</m> then normalcdf has parameters
       normalcdf(lower bound, upper bound, <m>\mu</m>, <m>\sigma</m>).
-      <alert>Note</alert>: we write <m>X\sim (\mu,\sigma^{2})</m> but we just
+      <alert>Note</alert>: we write <m>X\sim N(\mu,\sigma^{2})</m> but we just
       enter the standard deviation <m>\sigma</m> into the calculator app.
     </p>
 
@@ -493,14 +493,14 @@
       </p>
     </statement>
   </task>
-    <task workspace="1in">
+    <task workspace=".75in">
     <statement>
       <p>
          Find <m>P(|X|\lt 0.25)=</m>
       </p>
     </statement>
   </task>
-    <task workspace="1.5in">
+    <task workspace="1.25in">
     <statement>
       <p>
          Find value of <m>c</m> so that <m>P(|X-12|\lt c)=0.95</m>
@@ -663,9 +663,9 @@
          Match the random variable to the graph.
          </p>
          <p>
-          <m>X\sim N(0,2.25)</m>
-           <m>Y\sim N(2,0.04)</m>
-             <m>Z\sim N(0,1) </m>
+          <m>X\sim N(0,2.25)\,\,\,\,\,</m>
+           <m>Y\sim N(2,0.04)\,\,\,\,\,</m>
+             <m>Z\sim N(0,1)\,\,\,\,\, </m>
             <m>W\sim N(-2,0.25)</m>
       </p>
        <image scale="0.75" source="normal.png"/>
